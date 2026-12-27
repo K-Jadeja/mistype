@@ -4,7 +4,7 @@ import {
   useIntlDisplayNames,
   usePreferredLocale,
 } from "@keybr/intl";
-import { isPremiumUser, Pages, usePageData } from "@keybr/pages-shared";
+import { Pages, sourceUrl } from "@keybr/pages-shared";
 import { Link as StaticLink } from "@keybr/widget";
 import { FormattedMessage, useIntl } from "react-intl";
 import { Link as RouterLink } from "react-router";
@@ -14,107 +14,74 @@ export function SubMenu({ currentPath }: { readonly currentPath: string }) {
   const { formatMessage } = useIntl();
   return (
     <div className={styles.root}>
-      <MailLink />
-      <DiscordLink />
-      <GithubLink />
-      <RouterLink to={Pages.termsOfService.path}>
-        {formatMessage(Pages.termsOfService.link.label)}
-      </RouterLink>
+      <ImportLink />
+      <SourceLink />
+      <BasedOnLink />
       <RouterLink to={Pages.privacyPolicy.path}>
         {formatMessage(Pages.privacyPolicy.link.label)}
       </RouterLink>
       <LocaleSwitcher currentPath={currentPath} />
-      <TranslateLink />
-      <RemoveAdsLink />
     </div>
   );
 }
 
-function MailLink() {
+function ImportLink() {
   const { formatMessage } = useIntl();
   return (
     <StaticLink
-      href="mailto:info@keybr.com"
-      target="email"
+      href={`${sourceUrl}/blob/master/extension/README.md`}
+      target="github"
       title={formatMessage({
-        id: "footer.emailLink.description",
-        defaultMessage: "Send your comments and suggestions to info@keybr.com",
+        id: "footer.importLink.description",
+        defaultMessage:
+          "Install the browser extension which adds your typing history from keybr.com.",
       })}
     >
-      info@keybr.com
+      <FormattedMessage
+        id="footer.importLink.text"
+        defaultMessage="Import from keybr.com"
+      />
     </StaticLink>
   );
 }
 
-function DiscordLink() {
+function SourceLink() {
   const { formatMessage } = useIntl();
   return (
     <StaticLink
-      href="https://discord.gg/gY4RA4enVH"
-      target="discord"
+      href={sourceUrl}
+      target="github"
       title={formatMessage({
-        id: "footer.discordLink.description",
-        defaultMessage: "Discuss on our Discord server.",
+        id: "footer.sourceLink.description",
+        defaultMessage:
+          "This is free software. Get the source code, report a problem or suggest an idea.",
       })}
     >
-      Discord
+      <FormattedMessage
+        id="footer.sourceLink.text"
+        defaultMessage="Source code"
+      />
     </StaticLink>
   );
 }
 
-function GithubLink() {
+function BasedOnLink() {
   const { formatMessage } = useIntl();
   return (
     <StaticLink
       href="https://github.com/aradzie/keybr.com"
       target="github"
       title={formatMessage({
-        id: "footer.githubLink.description",
-        defaultMessage: "The source code of keybr.com is available on Github.",
-      })}
-    >
-      Github
-    </StaticLink>
-  );
-}
-
-function TranslateLink() {
-  const { formatMessage } = useIntl();
-  return (
-    <StaticLink
-      href="https://github.com/aradzie/keybr.com/blob/master/docs/translations.md"
-      target="github"
-      title={formatMessage({
-        id: "footer.translateLink.description",
-        defaultMessage: "Help us translate keybr.com into your language.",
+        id: "footer.basedOnLink.description",
+        defaultMessage:
+          "This is a modified version of keybr.com by Aliaksandr Radzivanovich.",
       })}
     >
       <FormattedMessage
-        id="footer.translateLink.text"
-        defaultMessage="Translate"
+        id="footer.basedOnLink.text"
+        defaultMessage="Based on keybr.com"
       />
     </StaticLink>
-  );
-}
-
-function RemoveAdsLink() {
-  const { formatMessage } = useIntl();
-  const { publicUser } = usePageData();
-  return (
-    isPremiumUser(publicUser) || (
-      <RouterLink
-        to={Pages.account.path}
-        title={formatMessage({
-          id: "footer.removeAds.description",
-          defaultMessage: "Purchase a premium account to remove ads.",
-        })}
-      >
-        {formatMessage({
-          id: "footer.removeAds.label",
-          defaultMessage: "Remove Ads",
-        })}
-      </RouterLink>
-    )
   );
 }
 

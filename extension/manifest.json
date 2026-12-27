@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "keybr.com history",
+  "name": "Mistype: history from keybr.com",
   "version": "1.0.0",
-  "description": "Brings your typing history from keybr.com to the adaptive typing tests.",
+  "description": "Adds your typing history from keybr.com to Mistype, so the first test is already made for you.",
   "minimum_chrome_version": "116",
   "permissions": ["offscreen"],
   "host_permissions": ["https://www.keybr.com/*"],
@@ -11,7 +11,10 @@
   },
   "content_scripts": [
     {
-      "matches": ["http://localhost:3000/*"],
+      "matches": [
+        "https://k-jadeja.github.io/mistype/*",
+        "http://localhost:3000/*"
+      ],
       "js": ["site.js"],
       "run_at": "document_start"
     },

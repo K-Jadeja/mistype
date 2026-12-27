@@ -28,7 +28,13 @@ test("render", async () => {
     </FakeIntlProvider>,
   );
 
-  isNotNull(await r.findByTitle("Change lesson settings", { exact: false }));
+  isNotNull(
+    await r.findByTitle(
+      "Change lesson settings",
+      { exact: false },
+      { timeout: 10000 },
+    ),
+  );
   includes(r.container.textContent!, "abcdefghij");
 
   r.unmount();

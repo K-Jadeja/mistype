@@ -8,6 +8,9 @@ const {
 
 const { join } = posix; // Asset URLs always use forward slashes.
 
+// The code refers to assets by these names, wherever they are served from.
+const assetsDir = "/assets/";
+
 export class ManifestPlugin {
   static serialize({ entrypoints, assets }) {
     return JSON.stringify({ entrypoints, assets }, null, 2);
@@ -100,7 +103,7 @@ function computeAssets({ publicPath, assets, assetsByChunkName }) {
   for (const [name, files] of Object.entries(assetsByChunkName)) {
     for (const file of files) {
       result.push({
-        name: join(publicPath, name + extname(file)),
+        name: join(assetsDir, name + extname(file)),
         file: join(publicPath, file),
       });
     }
@@ -109,7 +112,7 @@ function computeAssets({ publicPath, assets, assetsByChunkName }) {
   for (const { name, info: { sourceFilename: file = null } = null } of assets) {
     if (file != null) {
       result.push({
-        name: join(publicPath, basename(file)),
+        name: join(assetsDir, basename(file)),
         file: join(publicPath, name),
       });
     }

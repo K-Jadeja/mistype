@@ -5,7 +5,7 @@ import { FakeIntlProvider } from "@keybr/intl";
 import { PageDataContext, Pages } from "@keybr/pages-shared";
 import { load } from "cheerio";
 import { renderToStaticMarkup } from "react-dom/server";
-import { equal, isFalse, isTrue, like } from "rich-assert";
+import { deepEqual, equal, like } from "rich-assert";
 import { Shell } from "./Shell.tsx";
 
 test("render", () => {
@@ -40,46 +40,14 @@ test("render", () => {
     "data-color": "system",
     "data-font": "open-sans",
   });
-  isTrue(html.includes("google"));
-  isTrue(html.includes("cloudflare"));
-  equal($("nav").length, 0);
-});
-
-test("render alt", () => {
-  const html = renderToStaticMarkup(
-    <ManifestContext.Provider value={Manifest.fake}>
-      <PageDataContext.Provider
-        value={{
-          base: "https://www.keybr.com/",
-          locale: "en",
-          user: null,
-          publicUser: {
-            id: "abc",
-            name: "name",
-            imageUrl: null,
-            premium: true,
-          },
-          settings: null,
-        }}
-      >
-        <FakeIntlProvider>
-          <Shell page={Pages.practice} headers={fakeHeaders()} />
-        </FakeIntlProvider>
-      </PageDataContext.Provider>
-    </ManifestContext.Provider>,
+  equal($("title").text(), "Practice · Mistype");
+  // Our own scripts only, no ads and no trackers.
+  deepEqual(
+    $("script[src]")
+      .toArray()
+      .map((el) => $(el).attr("src")),
+    ["/assets/browser.js"],
   );
-
-  const $ = load(html);
-
-  like($("html").attr(), {
-    "prefix": "og: http://ogp.me/ns#",
-    "lang": "en",
-    "dir": "ltr",
-    "data-color": "system",
-    "data-font": "open-sans",
-  });
-  isFalse(html.includes("google"));
-  isFalse(html.includes("cloudflare"));
   equal($("nav").length, 0);
 });
 

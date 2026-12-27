@@ -1,15 +1,17 @@
 import {
   type AnyUser,
   Avatar,
+  isStaticSite,
   type PageInfo,
   Pages,
+  siteName,
   usePageData,
 } from "@keybr/pages-shared";
 import { Icon } from "@keybr/widget";
 import { clsx } from "clsx";
 import { type ReactNode } from "react";
 import { useIntl } from "react-intl";
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 import * as styles from "./NavMenu.module.less";
 import { SubMenu } from "./SubMenu.tsx";
 import { ThemeSwitcher } from "./themes/ThemeSwitcher.tsx";
@@ -19,7 +21,7 @@ export function NavMenu({ currentPath }: { readonly currentPath: string }) {
   return (
     <div className={styles.root}>
       <MenuItem>
-        <AccountLink user={publicUser} />
+        {isStaticSite ? <SiteLink /> : <AccountLink user={publicUser} />}
       </MenuItem>
 
       <MenuItem>
@@ -38,13 +40,17 @@ export function NavMenu({ currentPath }: { readonly currentPath: string }) {
         <MenuItemLink page={Pages.help} />
       </MenuItem>
 
-      <MenuItem>
-        <MenuItemLink page={Pages.highScores} />
-      </MenuItem>
+      {isStaticSite || (
+        <>
+          <MenuItem>
+            <MenuItemLink page={Pages.highScores} />
+          </MenuItem>
 
-      <MenuItem>
-        <MenuItemLink page={Pages.multiplayer} />
-      </MenuItem>
+          <MenuItem>
+            <MenuItemLink page={Pages.multiplayer} />
+          </MenuItem>
+        </>
+      )}
 
       <MenuItem>
         <MenuItemLink page={Pages.typingTest} />
@@ -63,6 +69,14 @@ export function NavMenu({ currentPath }: { readonly currentPath: string }) {
 
 function MenuItem({ children }: { readonly children: ReactNode }) {
   return <div className={styles.item}>{children}</div>;
+}
+
+function SiteLink() {
+  return (
+    <Link className={styles.siteLink} to={Pages.practice.path}>
+      {siteName}
+    </Link>
+  );
 }
 
 function AccountLink({ user }: { readonly user: AnyUser }) {

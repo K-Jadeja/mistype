@@ -13,6 +13,13 @@ import { ManifestPlugin } from "./webpack-manifest.js";
 
 const mode = process.env.NODE_ENV || "production";
 
+// If the address is given, then build a site made of static files, which does
+// not need a server. See `packages/keybr-pages-shared/lib/site.ts`.
+const staticSiteUrl = process.env.STATIC_SITE_URL || "";
+const staticSite = staticSiteUrl !== "";
+const staticSiteDir = join(import.meta.dirname, "build", "site");
+ENV["process.env.STATIC_SITE_URL"] = JSON.stringify(staticSiteUrl);
+
 console.log("webpack build time environment", ENV);
 
 const isVendor = (excludedVendors) => {
@@ -104,15 +111,19 @@ export default [
     target: "node",
     mode,
     context: import.meta.dirname,
-    entry: {
-      index: "./packages/server/lib/main.ts",
-      keybr: "./packages/server-cli/lib/main.ts",
-    },
+    entry: staticSite
+      ? { "static-site": "./packages/static-site/lib/main.ts" }
+      : {
+          index: "./packages/server/lib/main.ts",
+          keybr: "./packages/server-cli/lib/main.ts",
+        },
     output: {
-      path: join(import.meta.dirname, "root", "lib"),
+      path: staticSite
+        ? join(import.meta.dirname, "build", "static-site")
+        : join(import.meta.dirname, "root", "lib"),
       clean: false,
-      filename: "[name].js",
-      chunkFilename: "[name].js",
+      filename: staticSite ? "[name].cjs" : "[name].js",
+      chunkFilename: staticSite ? "[name].cjs" : "[name].js",
       assetModuleFilename: `[name][ext]`,
     },
     module: {
@@ -162,12 +173,15 @@ export default [
     entry: {
       browser: "./packages/keybr-pages-browser/lib/entry.ts",
       server: "./packages/keybr-pages-server/lib/entry.ts",
-      ads: "./packages/thirdparties-ads/lib/entry.ts",
     },
     output: {
-      path: join(import.meta.dirname, "root", "public", "assets"),
+      path: staticSite
+        ? join(staticSiteDir, "assets")
+        : join(import.meta.dirname, "root", "public", "assets"),
       clean: true,
-      publicPath: "/assets/",
+      publicPath: staticSite
+        ? new URL("assets/", staticSiteUrl).pathname
+        : "/assets/",
       filename: `${filename}.js`,
       chunkFilename: `${chunkFilename}.js`,
       assetModuleFilename: `${assetModuleFilename}[ext]`,
@@ -222,7 +236,7 @@ export default [
         ignoreOrder: true,
       }),
       new ManifestPlugin(),
-      ...(dev
+      ...(dev || staticSite // Static hosts compress files on their own.
         ? []
         : [
             new CompressionPlugin({

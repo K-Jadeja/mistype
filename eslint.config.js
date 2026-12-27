@@ -41,7 +41,15 @@ export default [
       "**/*.test.tsx",
     ],
     plugins: { "react-hooks": reactHooks },
-    rules: reactHooks.configs.recommended.rules,
+    rules: {
+      ...reactHooks.configs.recommended.rules,
+      // These rules are for the React Compiler, which is not used here. A few
+      // components from keybr.com were written before the rules appeared.
+      "react-hooks/immutability": "warn",
+      "react-hooks/preserve-manual-memoization": "warn",
+      "react-hooks/refs": "warn",
+      "react-hooks/set-state-in-effect": "warn",
+    },
   },
   {
     plugins: {

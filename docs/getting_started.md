@@ -24,8 +24,8 @@ with your own version on NodeJS.
 Clone this repository:
 
 ```shell
-git clone https://github.com/aradzie/keybr.com.git
-cd keybr.com
+git clone https://github.com/K-Jadeja/mistype.git
+cd mistype
 ```
 
 Install dependencies:

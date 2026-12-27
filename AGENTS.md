@@ -4,8 +4,9 @@ This file provides guidance to coding agents (Claude, Codex, etc) when working w
 
 ## What this is
 
-keybr.com is a NodeJS/React web app that teaches touch typing by generating lessons targeting a
-user's weakest keys. It's an npm workspaces monorepo built with `lage` as the
+Mistype is a modified version of keybr.com, a NodeJS/React web app that teaches touch typing by
+generating lessons targeting a user's weakest keys. Mistype adds lessons made from the user's own
+mistakes, and is published as a static site at https://k-jadeja.github.io/mistype/. It's an npm workspaces monorepo built with `lage` as the
 task runner across ~75 packages under `packages/*`.
 
 ## Common commands
@@ -22,6 +23,7 @@ npm run lint                         # eslint over the whole repo
 npm run lint-fix
 npm run stylelint                    # stylelint over *.less/*.css
 npm run format                       # prettier --write
+npm run build-site                   # builds the static site into build/site (see "Static site")
 npm start                            # starts the server (root/index.js), needs compile+build first
 npm run watch                        # webpack --watch, run alongside `npm start` for live rebuilds
 ```
@@ -120,6 +122,15 @@ run.
 Webpack (`webpack.config.js`) bundles the browser entry from `keybr-pages-browser` for `npm run
 build`/`build-dev`/`watch`; `webpack-manifest.js` wires the resulting asset manifest into the
 server for SSR.
+
+### Static site
+
+The public site is on GitHub Pages, so it has no server. `npm run build-site` sets
+`STATIC_SITE_URL`, which `webpack.config.js` puts into the code, and
+`packages/keybr-pages-shared/lib/site.ts` turns it into `isStaticSite` and `basePath`. Hide anything
+that needs the server (accounts, high scores, multiplayer, profiles of other people) if
+`isStaticSite`. `packages/static-site` writes the HTML pages. `.github/workflows/pages.yml`
+publishes the site on every push to `master`, together with `extension/` as a zip file.
 
 ### i18n
 

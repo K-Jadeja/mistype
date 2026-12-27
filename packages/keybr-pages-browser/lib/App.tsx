@@ -1,6 +1,7 @@
 import { ErrorHandler } from "@keybr/debug";
 import {
   getPageData,
+  isStaticSite,
   LoadingProgress,
   PageDataContext,
   Pages,
@@ -14,10 +15,13 @@ import { useIntl } from "react-intl";
 import { BrowserRouter, Route, Routes } from "react-router";
 import { IntlLoader } from "./loader/IntlLoader.tsx";
 import { Template } from "./Template.tsx";
-import { ThemeProvider } from "./themes/ThemeProvider.tsx";
+import { restoreTheme, ThemeProvider } from "./themes/ThemeProvider.tsx";
 import { Title } from "./Title.tsx";
 
 export function main() {
+  if (isStaticSite) {
+    restoreTheme(); // There is no server which can do it.
+  }
   createRoot(querySelector(Root.selector)).render(<App />);
 }
 
@@ -29,7 +33,6 @@ const MultiplayerPage = lazy(() => import("./pages/multiplayer.tsx"));
 const PracticePage = lazy(() => import("./pages/practice.tsx"));
 const ProfilePage = lazy(() => import("./pages/profile.tsx"));
 const TypingTestPage = lazy(() => import("./pages/typing-test.tsx"));
-const TermsOfServicePage = lazy(() => import("./pages/terms-of-service.tsx"));
 const PrivacyPolicyPage = lazy(() => import("./pages/privacy-policy.tsx"));
 
 export function App() {
@@ -149,17 +152,6 @@ function PageRoutes() {
               <Title page={Pages.typingTest} />
               <Suspense fallback={<LoadingProgress />}>
                 <TypingTestPage />
-              </Suspense>
-            </Template>
-          }
-        />
-        <Route
-          path={Pages.termsOfService.path}
-          element={
-            <Template path={Pages.termsOfService.path}>
-              <Title page={Pages.termsOfService} />
-              <Suspense fallback={<LoadingProgress />}>
-                <TermsOfServicePage />
               </Suspense>
             </Template>
           }

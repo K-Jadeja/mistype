@@ -1,65 +1,70 @@
-> **This is a modified version of [keybr.com](https://github.com/aradzie/keybr.com) by Aliaksandr Radzivanovich,
-> changed since December 2026.** It adds adaptive tests, which are made from your own mistakes.
-> It has the same license as the original, the GNU Affero General Public License v3.0.
+# [Mistype](https://k-jadeja.github.io/mistype/)
 
-## Adaptive tests
+[![CI](https://github.com/K-Jadeja/mistype/actions/workflows/ci.yml/badge.svg)](https://github.com/K-Jadeja/mistype/actions/workflows/ci.yml)
 
-The original finds the letters which are slow. Adaptive tests also find out *what went wrong*, and make the next test
-from it:
+**Typing tests that learn from your mistakes.** Mistype finds out what goes wrong when you type, and makes each next
+test from it.
+
+**[Try it →](https://k-jadeja.github.io/mistype/)** No account, no ads, no trackers. Everything stays in your browser.
+
+<p align="center">
+    <img src="assets/screenshot.png" alt="A typing test made from the mistakes in the previous ones" width="800"/>
+</p>
+
+## What it does
+
+Most typing sites tell you how fast you are. Some also find the letters which are slow. Mistype finds out *what went
+wrong*:
 
 * **Shift.** Holding Shift with the wrong hand, releasing it too early, or keeping it down for too long.
 * **Mixed up letters.** Which letter you hit instead of the right one.
 * **Pairs.** Letters typed in the wrong order, and pairs which are slow even if each letter is fast.
 
-Recent mistakes count more than the old ones. A weak spot which you have fixed goes away, and comes back later to check
-that it is still fixed. The tests are difficult on purpose, so every sixth one is a check-in with ordinary text, which
-shows your real progress.
+Then it picks real words which practice exactly that. Recent mistakes count more than the old ones. A weak spot which
+you have fixed goes away, and comes back later to check that it is still fixed. The tests are difficult on purpose, so
+every sixth one is a check-in with ordinary text, which shows your real progress.
 
 Have you practiced on keybr.com before? Install the [browser extension](./extension/README.md), and your history from
 there is added automatically, so the very first test is made from it.
 
-Mistakes are kept only in your browser. The code is in [`packages/keybr-lesson/lib/adaptive`](./packages/keybr-lesson/lib/adaptive).
+## How it works
 
----
+```
+keystrokes ──▶ MistakeTracker ──▶ MistakeProfile ──▶ findWeakSpots ──▶ AdaptiveLesson ──▶ next test
+               what went wrong    fades with time     what is worst     words which practice it
+```
 
-[![CI](https://github.com/aradzie/keybr.com/actions/workflows/ci.yml/badge.svg)](https://github.com/aradzie/keybr.com/actions/workflows/ci.yml)
+The code is in [`packages/keybr-lesson/lib/adaptive`](./packages/keybr-lesson/lib/adaptive), and it does not depend on
+the user interface.
 
-# [keybr.com](https://www.keybr.com/) is not (just) a typing test
+## Based on keybr.com
 
-<p align="center">
-    <img src="assets/screenshot.png" alt="screenshot" width="600"/>
-</p>
+Mistype is a modified version of [keybr.com](https://github.com/aradzie/keybr.com) by Aliaksandr Radzivanovich, changed
+since December 2026. The user interface, the languages, the keyboard layouts, the guided lessons and the statistics
+come from there. It is a separate project, not affiliated with keybr.com. What is new here:
 
-It's the smartest way to learn touch typing and improve your typing speed.
-On the surface, it looks pretty simple: it shows you a piece of text, and you type it out.
-But the devil is in the details — keybr.com offers a few unique features:
+* the adaptive tests,
+* the browser extension which adds the history from keybr.com,
+* a version of the site which is made of static files and does not need a server.
 
-* keybr.com tracks every single keystroke and computes statistics for each individual key.
-* It automatically generates lessons that focus on your weakest keys.
-* You can set your own target typing speed, and it tracks your progress toward that goal.
-* It starts with a small set of the most frequent letters in your language.
-* More letters are added once you reach the target speed with the current ones.
-* It can even predict how many more lessons you will need to complete to reach your target speed.
-* It provides a beautiful profile page with detailed graphs showing your learning progress.
-* It offers plenty of modes and configuration options.
+## Run it on your computer
 
-<p align="center">
-    <img src="docs/assets/graph.png" alt="screenshot" width="600"/>
-</p>
+You need [NodeJS](https://nodejs.org/) v26. To build the site as it is on GitHub Pages:
 
-## Can I contribute?
+```shell
+npm install
+env STATIC_SITE_URL=http://localhost:8080/ npm run build-site
+npx http-server build/site
+```
 
-Yes!
+Accounts, high scores and multiplayer from keybr.com need a server, so they are not on the public site.
+[Getting started](./docs/getting_started.md) explains how to run everything, and how to run the tests.
 
-* **[Give us a ⭐️.](https://github.com/aradzie/keybr.com)** Help this project gain visibility and stand out.
-* **[Report a bug.](https://github.com/aradzie/keybr.com/issues)** If something is not working, let us know.
-* **[Suggest a feature.](https://github.com/aradzie/keybr.com/issues)** We are open to new ideas.
-* **[Translate.](./docs/translations.md)** If you want to see keybr.com in your language.
-* **[Getting started.](./docs/getting_started.md)** Launch a local instance of keybr.com, make a pull request.
-* **[Add a keyboard.](docs/custom_keyboard.md)** Add a custom keyboard to keybr.com
-* **[Add a language.](docs/custom_language.md)** Add a custom language to keybr.com
-* **[Join our Discord server](https://discord.gg/gY4RA4enVH).** To discuss things in a less formal way.
+## Contribute
+
+[Report a problem or suggest an idea](https://github.com/K-Jadeja/mistype/issues). New languages, layouts and
+translations are better sent to [keybr.com](https://github.com/aradzie/keybr.com), so that everybody gets them.
 
 ## License
 
-Released under the GNU Affero General Public License v3.0.
+Released under the [GNU Affero General Public License v3.0](./LICENSE), the same as keybr.com.

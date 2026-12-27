@@ -1,11 +1,9 @@
 {
-  "extends": "../tsconfig-template-dom.json",
+  "extends": "../tsconfig-template.json",
   "compilerOptions": {
     "rootDir": "lib",
     "outDir": ".types",
     "emitDeclarationOnly": true
   },
-  "include": [
-    "lib/**/*"
-  ]
+  "include": ["../types/**/*", "lib/**/*"]
 }

@@ -9,6 +9,7 @@ import {
   mdiTrophyOutline,
 } from "@mdi/js";
 import { defineMessage, type MessageDescriptor } from "react-intl";
+import { basePath, siteName, siteUrl } from "./site.ts";
 import { type AnonymousUser, type AnyUser, type NamedUser } from "./types.ts";
 
 export type Meta = {
@@ -30,20 +31,20 @@ export type PageInfo = {
 
 export namespace Pages {
   const meta: Meta[] = [
-    { property: "fb:app_id", content: "545353762151265" },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: "https://www.keybr.com/" },
-    { property: "og:site_name", content: "keybr.com - Typing lessons" },
-    { property: "og:title", content: "keybr.com - Typing lessons" },
+    { property: "og:url", content: siteUrl },
+    { property: "og:site_name", content: siteName },
+    {
+      property: "og:title",
+      content: `${siteName} - Typing tests that learn from your mistakes`,
+    },
     {
       property: "og:description",
       content:
-        "Teaching the world to type at the speed of thought! Typing lessons that work.",
+        "Finds out what goes wrong when you type, and makes each next test from it. Free and open source.",
     },
-    { property: "og:image", content: "https://www.keybr.com/cover.png" },
-    { name: "twitter:card", content: "summary" },
-    { name: "twitter:site", content: "@keybrcom" },
-    { name: "twitter:creator", content: "@keybrcom" },
+    { property: "og:image", content: String(new URL("cover.png", siteUrl)) },
+    { name: "twitter:card", content: "summary_large_image" },
   ];
 
   export const account = {
@@ -258,21 +259,6 @@ export namespace Pages {
     ],
   } satisfies PageInfo;
 
-  export const termsOfService = {
-    path: "/terms-of-service",
-    title: defineMessage({
-      id: "t_Terms_of_Service",
-      defaultMessage: "Terms of Service",
-    }),
-    link: {
-      label: defineMessage({
-        id: "t_Terms_of_Service",
-        defaultMessage: "Terms of Service",
-      }),
-    },
-    meta: [{ name: "robots", content: "noindex" }],
-  } satisfies PageInfo;
-
   export const privacyPolicy = {
     path: "/privacy-policy",
     title: defineMessage({
@@ -307,14 +293,12 @@ export namespace Pages {
   }
 
   export function intlBase(locale: string): string {
-    return locale === defaultLocale ? "" : `/${locale}`;
+    return locale === defaultLocale ? basePath : `${basePath}/${locale}`;
   }
 
   export function intlPath(path: string, locale: string): string {
-    return locale === defaultLocale
-      ? path
-      : path === "/"
-        ? `/${locale}`
-        : `/${locale}${path}`;
+    return locale !== defaultLocale && path === "/"
+      ? intlBase(locale)
+      : `${intlBase(locale)}${path}`;
   }
 }

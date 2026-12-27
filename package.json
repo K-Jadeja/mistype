@@ -1,14 +1,14 @@
 {
   "private": true,
-  "name": "keybr.com",
+  "name": "mistype",
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://www.keybr.com",
+  "homepage": "https://k-jadeja.github.io/mistype/",
   "license": "GPL-3",
   "author": "Aliaksandr Radzivanovich <aradzivanovich@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git@github.com:aradzie/keybr.com.git"
+    "url": "git+https://github.com/K-Jadeja/mistype.git"
   },
   "workspaces": [
     "packages/*",
@@ -28,6 +28,7 @@
     "format": "prettier '{**/*,*}.{js,ts,tsx,less,css}' --write",
     "build": "env NODE_ENV=production webpack",
     "build-dev": "env NODE_ENV=development webpack",
+    "build-site": "env NODE_ENV=production STATIC_SITE_URL=${STATIC_SITE_URL:-https://k-jadeja.github.io/mistype/} webpack && node build/static-site/static-site.cjs build/site && cp root/public/favicon.ico root/public/cover.png build/site/",
     "watch": "env NODE_ENV=development webpack --watch",
     "start": "env NODE_ENV=development node --enable-source-maps ./root/index.js",
     "start-docker": "env NODE_ENV=production ./packages/devenv/lib/initdb.ts && env NODE_ENV=production node --enable-source-maps ./root/index.js"

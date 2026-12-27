@@ -9,6 +9,7 @@ import { fireEvent, render } from "@testing-library/react";
 import { PracticePage } from "./PracticePage.tsx";
 
 const faker = new ResultFaker();
+const timeout = 10000; // The first render is slow on a busy machine.
 
 test("render", async () => {
   PhoneticModelLoader.loader = FakePhoneticModel.loader;
@@ -28,9 +29,13 @@ test("render", async () => {
   );
 
   fireEvent.click(
-    await r.findByTitle("Change lesson settings", { exact: false }),
+    await r.findByTitle(
+      "Change lesson settings",
+      { exact: false },
+      { timeout },
+    ),
   );
-  fireEvent.click(await r.findByText("Done"));
+  fireEvent.click(await r.findByText("Done", {}, { timeout }));
 
   r.unmount();
 });

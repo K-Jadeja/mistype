@@ -1,4 +1,5 @@
 import { StylesheetAssets } from "@keybr/assets";
+import { basePath } from "@keybr/pages-shared";
 import { ThemePrefs, useTheme } from "@keybr/themes";
 import { Header, Link, Para } from "@keybr/widget";
 import { type ReactNode } from "react";
@@ -51,7 +52,7 @@ export function ErrorPage({
             </Header>
             <Para>{getDescription(error)}</Para>
             <Para>
-              <Link href="/">Start over</Link>
+              <Link href={`${basePath}/`}>Start over</Link>
             </Para>
           </div>
         </div>

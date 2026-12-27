@@ -1,6 +1,7 @@
 import { Layout, loadKeyboard } from "@keybr/keyboard";
 import { KeyLayer, VirtualKeyboard, ZonesLayer } from "@keybr/keyboard-ui";
 import { KeyLegendList } from "@keybr/lesson-ui";
+import { isStaticSite } from "@keybr/pages-shared";
 import { useSettings } from "@keybr/settings";
 import { singleLine, toTextDisplaySettings } from "@keybr/textinput";
 import { StaticText } from "@keybr/textinput-ui";
@@ -24,6 +25,21 @@ export function HelpPage() {
           "<h1>Learn to type faster</h1>" +
           "<h2>Touch typing</h2>" +
           "<p>This web application will help you to learn <em>touch typing</em>, which means typing through muscle memory without using your eyesight to find the keys on the keyboard. It can improve your typing speed and accuracy dramatically. The opposite is <em>hunt-and-peck typing</em>, a method of typing in which you look at the keyboard instead of the screen, and use only the index fingers.</p>"
+        }
+      />
+
+      <FormattedMessage
+        id="help.adaptive"
+        defaultMessage={
+          "<h2>Tests which are made from your mistakes</h2>" +
+          "<p>By default, every test is made from the mistakes in the previous ones. It is not only about slow letters, the application finds out what went wrong:</p>" +
+          "<ul>" +
+          "<li>You held <em>Shift</em> with the wrong hand, released it too early, or kept it down for too long.</li>" +
+          "<li>You mixed up two letters.</li>" +
+          "<li>You typed two letters in the wrong order, or a pair of letters is slow, even if each of them is fast.</li>" +
+          "</ul>" +
+          "<p>Then it picks real words which practice exactly that. Recent mistakes count more than the old ones. A weak spot which you have fixed goes away, and comes back later to check that it is still fixed. These tests are difficult on purpose, so every sixth one is a check-in with ordinary text, which shows your real progress.</p>" +
+          "<p>You can select another type of lessons in the settings. The guided lessons, which add letters one by one, are better if you are only starting to learn touch typing. The rest of this page is about them.</p>"
         }
       />
 
@@ -228,6 +244,15 @@ export function HelpPage() {
         </VirtualKeyboard>
       </Figure>
 
+      {/* The example profiles are kept on the server. */}
+      {isStaticSite || <Examples />}
+    </Article>
+  );
+}
+
+function Examples() {
+  return (
+    <>
       <FormattedMessage
         id="help.section6"
         defaultMessage={
@@ -287,6 +312,6 @@ export function HelpPage() {
           />
         </li>
       </ul>
-    </Article>
+    </>
   );
 }

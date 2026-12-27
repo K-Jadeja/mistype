@@ -1,14 +1,14 @@
 # English
 
-Translated: 386 messages, 5305 words
+Translated: 385 messages, 5486 words
 
 Untranslated: 0 messages, 0 words
 
 # Afrikaans
 
-Translated: 339 messages, 4744 words
+Translated: 331 messages, 4699 words
 
-Untranslated: 28 messages, 405 words
+Untranslated: 35 messages, 631 words
 
 * *Letters*
 * *Volume:*
@@ -17,110 +17,110 @@ Untranslated: 28 messages, 405 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
 * ...
 
 # Arabic
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Bulgarian
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Bangla
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Catalan
 
-Translated: 310 messages, 3556 words
+Translated: 302 messages, 3511 words
 
-Untranslated: 55 messages, 1571 words
+Untranslated: 62 messages, 1797 words
 
 * *Errors*
 * *Zones:*
@@ -129,6 +129,7 @@ Untranslated: 55 messages, 1571 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *Adaptive tests*
@@ -137,18 +138,17 @@ Untranslated: 55 messages, 1571 words
 * *Key sounds only*
 * *Relative Accuracy*
 * *Repeat each word:*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
-* *Check which Shift key I use*
-* *Delete everything learned from your mistakes.*
-* *No weak spots found, so this is ordinary text.*
+* *Import from keybr.com*
 * ...
 
 # Czech
 
-Translated: 338 messages, 4742 words
+Translated: 330 messages, 4697 words
 
-Untranslated: 29 messages, 407 words
+Untranslated: 36 messages, 633 words
 
 * *Font:*
 * *Syntax:*
@@ -157,26 +157,26 @@ Untranslated: 29 messages, 407 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
 * ...
 
 # Danish
 
-Translated: 331 messages, 4689 words
+Translated: 323 messages, 4644 words
 
-Untranslated: 34 messages, 438 words
+Untranslated: 41 messages, 664 words
 
 * *Score*
 * *Layout*
@@ -189,22 +189,22 @@ Untranslated: 34 messages, 438 words
 * *This test*
 * *Weak spots*
 * *Multiplayer*
+* *Source code*
 * *No mistakes.*
 * *Download data*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
-* *Check which Shift key I use*
-* *Delete everything learned from your mistakes.*
 * ...
 
 # German
 
-Translated: 339 messages, 4744 words
+Translated: 331 messages, 4699 words
 
-Untranslated: 28 messages, 405 words
+Untranslated: 35 messages, 631 words
 
 * *Capitals*
 * *Position*
@@ -213,54 +213,54 @@ Untranslated: 28 messages, 405 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
 * ...
 
 # Greek
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Esperanto
 
-Translated: 77 messages, 1126 words
+Translated: 72 messages, 1093 words
 
-Untranslated: 283 messages, 3965 words
+Untranslated: 287 messages, 4179 words
 
 * *GO!*
 * *Copy*
@@ -286,37 +286,37 @@ Untranslated: 283 messages, 3965 words
 
 # Spanish
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Estonian
 
-Translated: 338 messages, 4743 words
+Translated: 330 messages, 4698 words
 
-Untranslated: 29 messages, 406 words
+Untranslated: 36 messages, 632 words
 
 * *GO!*
 * *Font:*
@@ -326,25 +326,25 @@ Untranslated: 29 messages, 406 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
 * ...
 
 # Persian
 
-Translated: 295 messages, 2959 words
+Translated: 287 messages, 2914 words
 
-Untranslated: 70 messages, 2168 words
+Untranslated: 77 messages, 2394 words
 
 * *Books*
 * *Zones:*
@@ -354,6 +354,7 @@ Untranslated: 70 messages, 2168 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
@@ -362,17 +363,16 @@ Untranslated: 70 messages, 2168 words
 * *Forget mistakes*
 * *Key sounds only*
 * *Repeat each word:*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
-* *Check which Shift key I use*
-* *Keyboard hardware emulates layout*
 * ...
 
 # Finnish
 
-Translated: 208 messages, 2284 words
+Translated: 200 messages, 2239 words
 
-Untranslated: 153 messages, 2809 words
+Untranslated: 160 messages, 3035 words
 
 * *GO!*
 * *Time*
@@ -398,9 +398,9 @@ Untranslated: 153 messages, 2809 words
 
 # Faroese
 
-Translated: 44 messages, 583 words
+Translated: 40 messages, 559 words
 
-Untranslated: 315 messages, 4497 words
+Untranslated: 318 messages, 4702 words
 
 * *GO!*
 * *Copy*
@@ -426,9 +426,9 @@ Untranslated: 315 messages, 4497 words
 
 # French
 
-Translated: 333 messages, 4544 words
+Translated: 325 messages, 4499 words
 
-Untranslated: 34 messages, 605 words
+Untranslated: 41 messages, 831 words
 
 * *Zones:*
 * *Options*
@@ -440,23 +440,23 @@ Untranslated: 34 messages, 605 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
-* *Delete everything learned from your mistakes.*
-* *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
 * ...
 
 # Irish
 
-Translated: 337 messages, 4735 words
+Translated: 329 messages, 4690 words
 
-Untranslated: 30 messages, 414 words
+Untranslated: 37 messages, 640 words
 
 * *Zones:*
 * *Capitals*
@@ -465,54 +465,54 @@ Untranslated: 30 messages, 414 words
 * *This test*
 * *Weak spots*
 * *Smoothness:*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *M|T|W|T|F|S|S*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
-* *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
 * ...
 
 # Hebrew
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Croatian
 
-Translated: 337 messages, 4740 words
+Translated: 329 messages, 4695 words
 
-Untranslated: 30 messages, 409 words
+Untranslated: 37 messages, 635 words
 
 * *Font:*
 * *Reset*
@@ -522,53 +522,53 @@ Untranslated: 30 messages, 409 words
 * *This test*
 * *Weak spots*
 * *Multiplayer*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Premium account price:*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
-* *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
 * ...
 
 # Hungarian
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Indonesian
 
-Translated: 339 messages, 4744 words
+Translated: 331 messages, 4699 words
 
-Untranslated: 28 messages, 405 words
+Untranslated: 35 messages, 631 words
 
 * *GO!*
 * *Volume:*
@@ -577,26 +577,26 @@ Untranslated: 28 messages, 405 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
 * ...
 
 # Icelandic
 
-Translated: 95 messages, 1742 words
+Translated: 89 messages, 1701 words
 
-Untranslated: 265 messages, 3349 words
+Untranslated: 270 messages, 3571 words
 
 * *GO!*
 * *Copy*
@@ -622,9 +622,9 @@ Untranslated: 265 messages, 3349 words
 
 # Italian
 
-Translated: 334 messages, 4738 words
+Translated: 326 messages, 4693 words
 
-Untranslated: 32 messages, 409 words
+Untranslated: 39 messages, 635 words
 
 * *Font:*
 * *Layout*
@@ -637,50 +637,50 @@ Untranslated: 32 messages, 409 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
-* *Check which Shift key I use*
-* *Delete everything learned from your mistakes.*
-* *No weak spots found, so this is ordinary text.*
+* *Import from keybr.com*
 * ...
 
 # Japanese
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Korean
 
-Translated: 145 messages, 1297 words
+Translated: 138 messages, 1260 words
 
-Untranslated: 220 messages, 3830 words
+Untranslated: 226 messages, 4048 words
 
 * *Copy*
 * *Done*
@@ -706,37 +706,37 @@ Untranslated: 220 messages, 3830 words
 
 # Lithuanian
 
-Translated: 305 messages, 3388 words
+Translated: 297 messages, 3343 words
 
-Untranslated: 59 messages, 1730 words
+Untranslated: 66 messages, 1956 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
 * *Accuracy Streaks*
 * *Relative Accuracy*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
 * *No accuracy streaks.*
+* *Import from keybr.com*
 * *Practice numbers only.*
 * *Check which Shift key I use*
 * *The difference from the average value.*
-* *Delete everything learned from your mistakes.*
-* *Download all your typing data in JSON format.*
-* *No weak spots found, so this is ordinary text.*
 * ...
 
 # Mongolian
 
 Translated: 16 messages, 378 words
 
-Untranslated: 341 messages, 4673 words
+Untranslated: 340 messages, 4854 words
 
 * *GO!*
 * *Copy*
@@ -762,9 +762,9 @@ Untranslated: 341 messages, 4673 words
 
 # Norwegian Bokmål
 
-Translated: 211 messages, 2446 words
+Translated: 203 messages, 2401 words
 
-Untranslated: 151 messages, 2650 words
+Untranslated: 158 messages, 2876 words
 
 * *Done*
 * *Help*
@@ -790,37 +790,37 @@ Untranslated: 151 messages, 2650 words
 
 # Nepali
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Dutch
 
-Translated: 333 messages, 4736 words
+Translated: 325 messages, 4691 words
 
-Untranslated: 33 messages, 411 words
+Untranslated: 40 messages, 637 words
 
 * *Score*
 * *Zones:*
@@ -833,50 +833,50 @@ Untranslated: 33 messages, 411 words
 * *This test*
 * *Weak spots*
 * *Multiplayer*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
 * *Premium account*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
-* *Check which Shift key I use*
-* *Delete everything learned from your mistakes.*
 * ...
 
 # Polish
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Brazilian Portuguese
 
-Translated: 338 messages, 4743 words
+Translated: 330 messages, 4698 words
 
-Untranslated: 29 messages, 406 words
+Untranslated: 36 messages, 632 words
 
 * *Layout*
 * *Layout:*
@@ -886,25 +886,25 @@ Untranslated: 29 messages, 406 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
 * ...
 
 # European Portuguese
 
-Translated: 319 messages, 4618 words
+Translated: 311 messages, 4573 words
 
-Untranslated: 46 messages, 509 words
+Untranslated: 53 messages, 735 words
 
 * *Books*
 * *Layout*
@@ -919,20 +919,20 @@ Untranslated: 46 messages, 509 words
 * *Top score!*
 * *Top speed!*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
 * *Adaptive tests*
 * *Explain charts*
 * *Forget mistakes*
-* *Key sounds only*
 * ...
 
 # Romanian
 
-Translated: 298 messages, 3587 words
+Translated: 291 messages, 3543 words
 
-Untranslated: 62 messages, 1518 words
+Untranslated: 68 messages, 1743 words
 
 * *Font:*
 * *Layout*
@@ -944,9 +944,9 @@ Untranslated: 62 messages, 1518 words
 * *Check-ins*
 * *Last test*
 * *This test*
-* *Translate*
 * *Weak spots*
 * *Multiplayer*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
@@ -958,37 +958,37 @@ Untranslated: 62 messages, 1518 words
 
 # Russian
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Slovak
 
-Translated: 340 messages, 4745 words
+Translated: 332 messages, 4700 words
 
-Untranslated: 27 messages, 404 words
+Untranslated: 34 messages, 630 words
 
 * *Syntax:*
 * *Capitals*
@@ -996,27 +996,27 @@ Untranslated: 27 messages, 404 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
 * ...
 
 # Slovenian
 
-Translated: 340 messages, 4745 words
+Translated: 332 messages, 4700 words
 
-Untranslated: 27 messages, 404 words
+Untranslated: 34 messages, 630 words
 
 * *Font:*
 * *Capitals*
@@ -1024,55 +1024,55 @@ Untranslated: 27 messages, 404 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
 * ...
 
 # Albanian
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Swedish
 
-Translated: 338 messages, 4743 words
+Translated: 330 messages, 4698 words
 
-Untranslated: 29 messages, 406 words
+Untranslated: 36 messages, 632 words
 
 * *Layout*
 * *Layout:*
@@ -1082,25 +1082,25 @@ Untranslated: 29 messages, 406 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
-* *Nothing found yet. Complete a few tests first.*
-* *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
 * ...
 
 # Thai
 
-Translated: 329 messages, 4635 words
+Translated: 321 messages, 4590 words
 
-Untranslated: 36 messages, 492 words
+Untranslated: 43 messages, 718 words
 
 * *Zones:*
 * *Capitals*
@@ -1108,6 +1108,7 @@ Untranslated: 36 messages, 492 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
@@ -1117,18 +1118,17 @@ Untranslated: 36 messages, 492 words
 * *Average accuracy*
 * *Relative Accuracy*
 * *Repeat each word:*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
-* *Premium account price:*
-* *Check which Shift key I use*
-* *Delete everything learned from your mistakes.*
+* *Import from keybr.com*
 * ...
 
 # Turkish
 
-Translated: 227 messages, 2126 words
+Translated: 219 messages, 2081 words
 
-Untranslated: 135 messages, 2968 words
+Untranslated: 142 messages, 3194 words
 
 * *Books*
 * *Font:*
@@ -1146,129 +1146,129 @@ Untranslated: 135 messages, 2968 words
 * *Weak spots*
 * *Line cursor*
 * *Source code*
+* *Source code*
 * *Whitespace:*
 * *Block cursor*
 * *No mistakes.*
-* *Top accuracy*
 * ...
 
 # Ukrainian
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Vietnamese
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Simplified Chinese
 
-Translated: 340 messages, 4739 words
+Translated: 332 messages, 4694 words
 
-Untranslated: 27 messages, 410 words
+Untranslated: 34 messages, 636 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *M|T|W|T|F|S|S*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
 * ...
 
 # Traditional Chinese
 
-Translated: 341 messages, 4746 words
+Translated: 333 messages, 4701 words
 
-Untranslated: 26 messages, 403 words
+Untranslated: 33 messages, 629 words
 
 * *Capitals*
 * *Check-ins*
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
-* *Are you sure you want to delete everything learned from your...*
+* *This is a modified version of keybr.com by Aliaksandr Radziv...*
 * ...
 
 # Chinese (Taiwan)
 
-Translated: 340 messages, 4745 words
+Translated: 332 messages, 4700 words
 
-Untranslated: 27 messages, 404 words
+Untranslated: 34 messages, 630 words
 
 * *GO!*
 * *Capitals*
@@ -1276,18 +1276,18 @@ Untranslated: 27 messages, 404 words
 * *Last test*
 * *This test*
 * *Weak spots*
+* *Source code*
 * *No mistakes.*
 * *Adaptive tests*
 * *Forget mistakes*
 * *Key sounds only*
+* *Based on keybr.com*
 * *Left-hand capitals*
 * *Right-hand capitals*
+* *Import from keybr.com*
 * *Check which Shift key I use*
 * *Delete everything learned from your mistakes.*
 * *No weak spots found, so this is ordinary text.*
 * *Nothing found yet. Complete a few tests first.*
 * *You have fixed this one, let’s check that it is still so.*
-* *Ordinary text, to see how you type. The next tests will be m...*
-* *Added {count, plural, one {# lesson} other {# lessons}} from...*
-* *Check-in. This is ordinary text not aimed at your mistakes, ...*
 * ...

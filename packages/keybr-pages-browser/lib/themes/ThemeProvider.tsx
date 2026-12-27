@@ -67,6 +67,11 @@ export function ThemeProvider({ children }: { readonly children: ReactNode }) {
   );
 }
 
+/** Applies the theme which was selected earlier. */
+export function restoreTheme() {
+  switchTheme(readPrefs());
+}
+
 function switchTheme(prefs: ThemePrefs) {
   ((elem) => {
     elem.setAttribute(ThemePrefs.colorAttrName, prefs.color);

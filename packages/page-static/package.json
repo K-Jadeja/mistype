@@ -6,7 +6,7 @@
   "main": "lib/index.ts",
   "types": ".types/index.d.ts",
   "dependencies": {
-    "@keybr/thirdparties": "*",
+    "@keybr/pages-shared": "*",
     "@keybr/widget": "*"
   },
   "devDependencies": {},
