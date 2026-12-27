@@ -119,7 +119,14 @@ export class Presenter extends PureComponent<Props, State> {
                 />
               </Zoomer>
             }
-            tour={tour && <PracticeTour onClose={handleTourClose} />}
+            tour={
+              tour && (
+                <PracticeTour
+                  adaptive={state.plan != null}
+                  onClose={handleTourClose}
+                />
+              )
+            }
           />
         );
       case View.Compact:

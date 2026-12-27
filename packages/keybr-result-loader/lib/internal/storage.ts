@@ -97,7 +97,10 @@ function translateErrors(storage: ResultStorage): ResultStorage {
 function validateResults(storage: ResultStorage): ResultStorage {
   return new (class ErrorTranslator implements ResultStorage {
     async load(pl?: ProgressListener): Promise<Result[]> {
-      return recoverResults(await storage.load(pl));
+      // The history from keybr.com is added after the lessons which are newer.
+      return recoverResults(await storage.load(pl)).sort(
+        (a, b) => a.timeStamp - b.timeStamp,
+      );
     }
 
     async append(

@@ -1,4 +1,5 @@
 import {
+  type AdaptiveLesson,
   type BooksLesson,
   type CodeLesson,
   type CustomTextLesson,
@@ -14,6 +15,7 @@ import { type Settings, useSettings } from "@keybr/settings";
 import { Tab, TabList } from "@keybr/widget";
 import { type ReactNode } from "react";
 import { useIntl } from "react-intl";
+import { AdaptiveLessonSettings } from "./lesson/AdaptiveLessonSettings.tsx";
 import { BooksLessonSettings } from "./lesson/BooksLessonSettings.tsx";
 import { CodeLessonSettings } from "./lesson/CodeLessonSettings.tsx";
 import { CustomTextLessonSettings } from "./lesson/CustomTextLessonSettings.tsx";
@@ -36,6 +38,12 @@ export function LessonSettings(): ReactNode {
           );
         }}
       >
+        <Tab
+          label={formatMessage({
+            id: "t_Adaptive_tests",
+            defaultMessage: "Adaptive tests",
+          })}
+        />
         <Tab
           label={formatMessage({
             id: "t_Guided_lessons",
@@ -88,6 +96,8 @@ export function LessonSettings(): ReactNode {
 
 function tabBody(settings: Settings, lesson: Lesson): ReactNode {
   switch (settings.get(lessonProps.type)) {
+    case LessonType.ADAPTIVE:
+      return <AdaptiveLessonSettings lesson={lesson as AdaptiveLesson} />;
     case LessonType.GUIDED:
       return <GuidedLessonSettings lesson={lesson as GuidedLesson} />;
     case LessonType.WORDLIST:

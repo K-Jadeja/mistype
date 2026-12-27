@@ -9,7 +9,14 @@ import {
   useTimeout,
   useWindowEvent,
 } from "@keybr/widget";
-import { memo, type ReactNode, useMemo, useRef, useState } from "react";
+import {
+  memo,
+  type ReactNode,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Presenter } from "./Presenter.tsx";
 import {
   type LastLesson,
@@ -61,24 +68,27 @@ function useLessonState(
 ) {
   const keyboard = useKeyboard();
   const timeout = useTimeout();
-  const [key, setKey] = useState(0); // Creates new LessonState instances.
+  const [last, setLast] = useState<{ readonly lesson: LastLesson | null }>({
+    lesson: null,
+  }); // Creates new LessonState instances.
   const [, setLines] = useState<LineList>({ text: "", lines: [] }); // Forces UI update.
   const [, setDepressedKeys] = useState<readonly KeyId[]>([]); // Forces UI update.
-  const lastLessonRef = useRef<LastLesson | null>(null);
 
   const onResultRef = useRef(onResult);
-  onResultRef.current = onResult;
+  useLayoutEffect(() => {
+    onResultRef.current = onResult;
+  });
 
   return useMemo(() => {
     // New lesson.
+    // eslint-disable-next-line react-hooks/refs -- Called later, on input events.
     const state = new LessonState(progress, (result, textInput) => {
-      setKey(key + 1);
-      lastLessonRef.current = makeLastLesson(result, textInput.steps);
+      setLast({
+        lesson: makeLastLesson(result, textInput.steps, state.tracker.slips),
+      });
       onResultRef.current(result);
     });
-    state.lastLesson = lastLessonRef.current;
-    setLines(state.lines);
-    setDepressedKeys(state.depressedKeys);
+    state.setLastLesson(last.lesson);
     const handleResetLesson = () => {
       state.resetLesson();
       setLines(state.lines);
@@ -97,11 +107,13 @@ function useLessonState(
       keyboard,
       {
         onKeyDown: (event) => {
+          state.onKeyDown(event);
           setDepressedKeys(
             (state.depressedKeys = addKey(state.depressedKeys, event.code)),
           );
         },
         onKeyUp: (event) => {
+          state.onKeyUp(event);
           setDepressedKeys(
             (state.depressedKeys = deleteKey(state.depressedKeys, event.code)),
           );
@@ -123,5 +135,5 @@ function useLessonState(
       handleKeyUp: onKeyUp,
       handleInput: onInput,
     };
-  }, [progress, keyboard, timeout, key]);
+  }, [progress, keyboard, timeout, last]);
 }

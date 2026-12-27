@@ -1,4 +1,5 @@
 import { Ngram2 } from "@keybr/keyboard";
+import { type Slip } from "@keybr/lesson";
 import { Histogram, KeySet } from "@keybr/math";
 import { type Result } from "@keybr/result";
 import { type Step } from "@keybr/textinput";
@@ -10,11 +11,13 @@ export type LastLesson = {
   readonly misses: Histogram<HasCodePoint>;
   readonly hits2: Ngram2;
   readonly misses2: Ngram2;
+  readonly slips: readonly Slip[];
 };
 
 export function makeLastLesson(
   result: Result,
   steps: readonly Step[],
+  slips: readonly Slip[],
 ): LastLesson {
   const keySet = new KeySet<HasCodePoint>([]);
   const hits = new Histogram(keySet);
@@ -31,5 +34,5 @@ export function makeLastLesson(
   for (let i = 0; i < steps.length - 1; i++) {
     hits2.add(steps[i].codePoint, steps[i + 1].codePoint, 1);
   }
-  return { result, hits, misses, hits2, misses2 };
+  return { result, hits, misses, hits2, misses2, slips };
 }

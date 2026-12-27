@@ -1,3 +1,4 @@
+import { MistakeStore } from "@keybr/lesson";
 import { useResults } from "@keybr/result";
 import { Button, Field, FieldList, Icon } from "@keybr/widget";
 import { mdiDeleteForever, mdiDownload } from "@mdi/js";
@@ -67,6 +68,7 @@ function useCommands() {
       });
       if (window.confirm(message)) {
         clearResults();
+        MistakeStore.clearAll();
       }
     },
   };

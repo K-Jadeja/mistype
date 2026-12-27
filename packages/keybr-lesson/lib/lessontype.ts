@@ -2,6 +2,7 @@ import { Enum, type EnumItem } from "@keybr/lang";
 import { TextType } from "@keybr/result";
 
 export class LessonType implements EnumItem {
+  static readonly ADAPTIVE = new LessonType("adaptive", TextType.NATURAL);
   static readonly GUIDED = new LessonType("guided", TextType.GENERATED);
   static readonly WORDLIST = new LessonType("wordlist", TextType.NATURAL);
   static readonly BOOKS = new LessonType("books", TextType.NATURAL);
@@ -9,6 +10,7 @@ export class LessonType implements EnumItem {
   static readonly CODE = new LessonType("code", TextType.CODE);
   static readonly NUMBERS = new LessonType("numbers", TextType.NUMBERS);
   static readonly ALL = new Enum<LessonType>(
+    LessonType.ADAPTIVE,
     LessonType.GUIDED,
     LessonType.WORDLIST,
     LessonType.BOOKS,

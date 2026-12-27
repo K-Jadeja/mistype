@@ -91,6 +91,13 @@ lage's scoping, e.g. `npx lage test --scope @keybr/lesson`.
 - `packages/keybr-lesson`, `keybr-phonetic-model*`, `keybr-textinput*`, `keybr-result*` — the core
   typing-lesson domain logic: lesson generation from weak-key statistics, keystroke capture and
   scoring, per-user result history/persistence.
+- `packages/keybr-lesson/lib/adaptive` — lessons made from the user's own mistakes. `MistakeTracker`
+  classifies each mistake in a test (any lesson type), `MistakeProfile` accumulates them with fading,
+  `findWeakSpots` ranks them, and `AdaptiveLesson` plans and generates the next test. `MistakeStore`
+  keeps the profile in the browser's `localStorage`, one per keyboard layout.
+- `extension/` — a browser extension (Manifest V3, plain JavaScript, no build step) which reads the
+  user's history from keybr.com. `keybr-result-loader/lib/internal/keybrhistory.ts` asks it for the
+  history and merges the new lessons, `keybr-lesson/lib/adaptive/history.ts` learns from them.
 - `packages/keybr-database`, `keybr-settings-database`, `keybr-result-userdata` — persistence
   layer, built on `knex`/`objection`.
 - `packages/keybr-content*`, `keybr-lang`, `keybr-phonetic-model*` — per-language lesson content

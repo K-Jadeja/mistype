@@ -1,6 +1,6 @@
 # English
 
-Translated: 342 messages, 4749 words
+Translated: 386 messages, 5305 words
 
 Untranslated: 0 messages, 0 words
 
@@ -8,114 +8,259 @@ Untranslated: 0 messages, 0 words
 
 Translated: 339 messages, 4744 words
 
-Untranslated: 3 messages, 5 words
+Untranslated: 28 messages, 405 words
 
 * *Letters*
 * *Volume:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* ...
 
 # Arabic
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Bulgarian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Bangla
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Catalan
 
 Translated: 310 messages, 3556 words
 
-Untranslated: 30 messages, 1171 words
+Untranslated: 55 messages, 1571 words
 
 * *Errors*
 * *Zones:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
 * *Sound theme:*
+* *Adaptive tests*
 * *Explain charts*
+* *Forget mistakes*
 * *Key sounds only*
 * *Relative Accuracy*
 * *Repeat each word:*
-* *The previous keys are also above the target speed*
-* *Generate lessons that resemble the specified programming lan...*
-* *Practice punctuation characters that are specific to a progr...*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Show color coding of the keyboard zones. Use this option to ...*
-* *Generate typing lessons from the text of a book. All keys ar...*
-* *Highlight a key that must to be pressed next. Use this optio...*
-* *<p>This indicator shows the current subset of letters used t...*
-* *Repeat each word a number of times. Type a word for the firs...*
-* *See how accurate you type relative to other users. The highe...*
-* *Adjust the amount of basic punctuation characters added to t...*
-* *<p>This indicator can also be used to predict the remaining ...*
-* *<p>This is the accuracy indicator and the difference from th...*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
 * ...
 
 # Czech
 
 Translated: 338 messages, 4742 words
 
-Untranslated: 4 messages, 7 words
+Untranslated: 29 messages, 407 words
 
 * *Font:*
 * *Syntax:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
 * *Sound theme:*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* ...
 
 # Danish
 
 Translated: 331 messages, 4689 words
 
-Untranslated: 9 messages, 38 words
+Untranslated: 34 messages, 438 words
 
 * *Score*
 * *Layout*
 * *Layout:*
 * *Layouts*
+* *Capitals*
 * *Position*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
 * *Multiplayer*
+* *No mistakes.*
 * *Download data*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
-* *Repeat each word a number of times. Type a word for the firs...*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* ...
 
 # German
 
 Translated: 339 messages, 4744 words
 
-Untranslated: 3 messages, 5 words
+Untranslated: 28 messages, 405 words
 
+* *Capitals*
 * *Position*
 * *Alphabet:*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* ...
 
 # Greek
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Esperanto
 
 Translated: 77 messages, 1126 words
 
-Untranslated: 258 messages, 3565 words
+Untranslated: 283 messages, 3965 words
 
 * *GO!*
 * *Copy*
@@ -143,54 +288,91 @@ Untranslated: 258 messages, 3565 words
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Estonian
 
 Translated: 338 messages, 4743 words
 
-Untranslated: 4 messages, 6 words
+Untranslated: 29 messages, 406 words
 
 * *GO!*
 * *Font:*
+* *Capitals*
 * *Progress*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* ...
 
 # Persian
 
 Translated: 295 messages, 2959 words
 
-Untranslated: 45 messages, 1768 words
+Untranslated: 70 messages, 2168 words
 
 * *Books*
 * *Zones:*
 * *Syntax:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
+* *Adaptive tests*
 * *Explain charts*
+* *Forget mistakes*
 * *Key sounds only*
 * *Repeat each word:*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
 * *Keyboard hardware emulates layout*
-* *Circle color: {label1} – hit count, {label2} – miss count.*
-* *Practice punctuation characters that are specific to a progr...*
-* *Show color coding of the keyboard zones. Use this option to ...*
-* *Bar color: {label1} – hit count, {label2} – miss count, {lab...*
-* *Generate typing lessons from the text of a book. All keys ar...*
-* *Horizontal axis: lesson number. Vertical axis: typing speed ...*
-* *<a>Benford’s law</a> is an observation that in many real-lif...*
-* *You don’t have any accuracy streaks. Consider completing a l...*
-* *These are the typing assists which help your preserve your c...*
-* *Horizontal axis: lesson number. Vertical axis: {label1} – ty...*
-* *Horizontal axis: lesson number. Vertical axis: {label1} – ty...*
 * ...
 
 # Finnish
 
 Translated: 208 messages, 2284 words
 
-Untranslated: 128 messages, 2409 words
+Untranslated: 153 messages, 2809 words
 
 * *GO!*
 * *Time*
@@ -198,27 +380,27 @@ Untranslated: 128 messages, 2409 words
 * *Metrics*
 * *Not set*
 * *Syntax:*
+* *Capitals*
 * *Position*
 * *Practice*
 * *Settings*
+* *Check-ins*
+* *Last test*
+* *This test*
 * *Top speed*
 * *Uncertain*
 * *Characters*
 * *Top speed!*
+* *Weak spots*
 * *High Scores*
 * *Multiplayer*
-* *Smoothness:*
-* *Play sounds:*
-* *Average speed*
-* *Benford’s law*
-* *Download data*
 * ...
 
 # Faroese
 
 Translated: 44 messages, 583 words
 
-Untranslated: 290 messages, 4097 words
+Untranslated: 315 messages, 4497 words
 
 * *GO!*
 * *Copy*
@@ -246,73 +428,175 @@ Untranslated: 290 messages, 4097 words
 
 Translated: 333 messages, 4544 words
 
-Untranslated: 9 messages, 205 words
+Untranslated: 34 messages, 605 words
 
 * *Zones:*
 * *Options*
 * *Volume:*
+* *Capitals*
 * *Position*
 * *Alphabet:*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
-* *Above are listed the longest continuous sequences of lessons...*
-* *When you focus on a new key, it is very likely that the spee...*
-* *The target speed is used to measure the confidence level and...*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* ...
 
 # Irish
 
 Translated: 337 messages, 4735 words
 
-Untranslated: 5 messages, 14 words
+Untranslated: 30 messages, 414 words
 
 * *Zones:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
 * *Smoothness:*
+* *No mistakes.*
 * *Sound theme:*
 * *M|T|W|T|F|S|S*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* ...
 
 # Hebrew
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Croatian
 
 Translated: 337 messages, 4740 words
 
-Untranslated: 5 messages, 9 words
+Untranslated: 30 messages, 409 words
 
 * *Font:*
 * *Reset*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
 * *Multiplayer*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
 * *Premium account price:*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* ...
 
 # Hungarian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Indonesian
 
 Translated: 339 messages, 4744 words
 
-Untranslated: 3 messages, 5 words
+Untranslated: 28 messages, 405 words
 
 * *GO!*
 * *Volume:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* ...
 
 # Icelandic
 
 Translated: 95 messages, 1742 words
 
-Untranslated: 240 messages, 2949 words
+Untranslated: 265 messages, 3349 words
 
 * *GO!*
 * *Copy*
@@ -340,7 +624,7 @@ Untranslated: 240 messages, 2949 words
 
 Translated: 334 messages, 4738 words
 
-Untranslated: 7 messages, 9 words
+Untranslated: 32 messages, 409 words
 
 * *Font:*
 * *Layout*
@@ -348,21 +632,55 @@ Untranslated: 7 messages, 9 words
 * *Layout:*
 * *Layouts*
 * *Volume:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* ...
 
 # Japanese
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Korean
 
 Translated: 145 messages, 1297 words
 
-Untranslated: 195 messages, 3430 words
+Untranslated: 220 messages, 3830 words
 
 * *Copy*
 * *Done*
@@ -381,44 +699,44 @@ Untranslated: 195 messages, 3430 words
 * *Syntax:*
 * *Volume:*
 * *All keys*
+* *Capitals*
 * *Chapters*
 * *Keyboard*
-* *Previous*
 * ...
 
 # Lithuanian
 
 Translated: 305 messages, 3388 words
 
-Untranslated: 34 messages, 1330 words
+Untranslated: 59 messages, 1730 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
 * *Accuracy Streaks*
 * *Relative Accuracy*
+* *Left-hand capitals*
+* *Right-hand capitals*
 * *No accuracy streaks.*
 * *Practice numbers only.*
+* *Check which Shift key I use*
 * *The difference from the average value.*
+* *Delete everything learned from your mistakes.*
 * *Download all your typing data in JSON format.*
-* *The detailed statistics regarding your learning progress.*
-* *Permanently delete all of your typing data and reset statist...*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Adjust the number of words in the lesson text. Making lesson...*
-* *Show color coding of the keyboard zones. Use this option to ...*
-* *Are you sure you want to delete all data and reset your prof...*
-* *You don’t have any accuracy streaks. Consider completing a l...*
-* *Highlight a key that must to be pressed next. Use this optio...*
-* *<p>This indicator shows the current subset of letters used t...*
-* *Repeat each word a number of times. Type a word for the firs...*
-* *See how accurate you type relative to other users. The highe...*
-* *Manually unlock the remaining letters. Use this option if wa...*
-* *Adjust the amount of capital letters added to the lesson tex...*
+* *No weak spots found, so this is ordinary text.*
 * ...
 
 # Mongolian
 
 Translated: 16 messages, 378 words
 
-Untranslated: 316 messages, 4273 words
+Untranslated: 341 messages, 4673 words
 
 * *GO!*
 * *Copy*
@@ -446,7 +764,7 @@ Untranslated: 316 messages, 4273 words
 
 Translated: 211 messages, 2446 words
 
-Untranslated: 126 messages, 2250 words
+Untranslated: 151 messages, 2650 words
 
 * *Done*
 * *Help*
@@ -455,68 +773,138 @@ Untranslated: 126 messages, 2250 words
 * *Speed*
 * *Account*
 * *Accuracy*
+* *Capitals*
 * *Settings*
 * *Alphabet:*
+* *Check-ins*
 * *Examples:*
+* *Last test*
+* *This test*
 * *All sounds*
 * *Daily goal*
 * *Last speed*
+* *Weak spots*
 * *Custom text*
 * *Daily goal:*
-* *Smoothness:*
-* *Whitespace:*
-* *Cursor shape:*
-* *Learning rate*
-* *No whitespace*
 * ...
 
 # Nepali
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Dutch
 
 Translated: 333 messages, 4736 words
 
-Untranslated: 8 messages, 11 words
+Untranslated: 33 messages, 411 words
 
 * *Score*
 * *Zones:*
 * *Account*
 * *Letters*
 * *Volume:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
 * *Multiplayer*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
 * *Premium account*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* ...
 
 # Polish
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Brazilian Portuguese
 
 Translated: 338 messages, 4743 words
 
-Untranslated: 4 messages, 6 words
+Untranslated: 29 messages, 406 words
 
 * *Layout*
 * *Layout:*
 * *Layouts*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* ...
 
 # European Portuguese
 
 Translated: 319 messages, 4618 words
 
-Untranslated: 21 messages, 109 words
+Untranslated: 46 messages, 509 words
 
 * *Books*
 * *Layout*
@@ -524,27 +912,27 @@ Untranslated: 21 messages, 109 words
 * *Layout:*
 * *Layouts*
 * *Volume:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
 * *Top score!*
 * *Top speed!*
+* *Weak spots*
+* *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
+* *Adaptive tests*
 * *Explain charts*
+* *Forget mistakes*
 * *Key sounds only*
-* *Average accuracy*
-* *Relative Accuracy*
-* *Repeat each word:*
-* *Daily goal reached!*
-* *New letter unlocked!*
-* *Premium account price:*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Repeat each word a number of times. Type a word for the firs...*
 * ...
 
 # Romanian
 
 Translated: 298 messages, 3587 words
 
-Untranslated: 37 messages, 1118 words
+Untranslated: 62 messages, 1518 words
 
 * *Font:*
 * *Layout*
@@ -552,90 +940,195 @@ Untranslated: 37 messages, 1118 words
 * *Account*
 * *Layout:*
 * *Layouts*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
 * *Translate*
+* *Weak spots*
 * *Multiplayer*
+* *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
+* *Adaptive tests*
 * *Forgive errors*
+* *Forget mistakes*
 * *Key sounds only*
-* *Average accuracy*
-* *Relative Accuracy*
-* *Repeat each word:*
-* *Start in {countDown}*
-* *Premium account price:*
-* *Enter full-screen mode.*
-* *<h1>Connecting to Server...</h1><p>Establishing connection t...*
-* *<p>The precise meaning of each indicator color is given in t...*
 * ...
 
 # Russian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Slovak
 
 Translated: 340 messages, 4745 words
 
-Untranslated: 2 messages, 4 words
+Untranslated: 27 messages, 404 words
 
 * *Syntax:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* ...
 
 # Slovenian
 
 Translated: 340 messages, 4745 words
 
-Untranslated: 2 messages, 4 words
+Untranslated: 27 messages, 404 words
 
 * *Font:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* ...
 
 # Albanian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Swedish
 
 Translated: 338 messages, 4743 words
 
-Untranslated: 4 messages, 6 words
+Untranslated: 29 messages, 406 words
 
 * *Layout*
 * *Layout:*
 * *Syntax:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* ...
 
 # Thai
 
 Translated: 329 messages, 4635 words
 
-Untranslated: 11 messages, 92 words
+Untranslated: 36 messages, 492 words
 
 * *Zones:*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
 * *Sound theme:*
 * *Top accuracy*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
 * *Average accuracy*
 * *Relative Accuracy*
 * *Repeat each word:*
+* *Left-hand capitals*
+* *Right-hand capitals*
 * *Premium account price:*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Repeat each word a number of times. Type a word for the firs...*
-* *See how accurate you type relative to other users. The highe...*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* ...
 
 # Turkish
 
 Translated: 227 messages, 2126 words
 
-Untranslated: 110 messages, 2568 words
+Untranslated: 135 messages, 2968 words
 
 * *Books*
 * *Font:*
@@ -644,59 +1137,157 @@ Untranslated: 110 messages, 2568 words
 * *Preview*
 * *Sign-In*
 * *Syntax:*
+* *Capitals*
 * *Alphabet:*
+* *Check-ins*
+* *Last test*
+* *This test*
 * *Box cursor*
+* *Weak spots*
 * *Line cursor*
 * *Source code*
 * *Whitespace:*
 * *Block cursor*
+* *No mistakes.*
 * *Top accuracy*
-* *No whitespace*
-* *Smooth cursor*
-* *Bar whitespace*
-* *Emulate layout*
-* *Explain charts*
-* *Highlight keys*
 * ...
 
 # Ukrainian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Vietnamese
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Simplified Chinese
 
 Translated: 340 messages, 4739 words
 
-Untranslated: 2 messages, 10 words
+Untranslated: 27 messages, 410 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
 * *M|T|W|T|F|S|S*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* ...
 
 # Traditional Chinese
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 26 messages, 403 words
 
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* *Are you sure you want to delete everything learned from your...*
+* ...
 
 # Chinese (Taiwan)
 
 Translated: 340 messages, 4745 words
 
-Untranslated: 2 messages, 4 words
+Untranslated: 27 messages, 404 words
 
 * *GO!*
+* *Capitals*
+* *Check-ins*
+* *Last test*
+* *This test*
+* *Weak spots*
+* *No mistakes.*
+* *Adaptive tests*
+* *Forget mistakes*
 * *Key sounds only*
+* *Left-hand capitals*
+* *Right-hand capitals*
+* *Check which Shift key I use*
+* *Delete everything learned from your mistakes.*
+* *No weak spots found, so this is ordinary text.*
+* *Nothing found yet. Complete a few tests first.*
+* *You have fixed this one, let’s check that it is still so.*
+* *Ordinary text, to see how you type. The next tests will be m...*
+* *Added {count, plural, one {# lesson} other {# lessons}} from...*
+* *Check-in. This is ordinary text not aimed at your mistakes, ...*
+* ...

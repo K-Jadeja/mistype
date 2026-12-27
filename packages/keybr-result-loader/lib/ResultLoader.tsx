@@ -1,5 +1,8 @@
 import { LoadingProgress, usePageData } from "@keybr/pages-shared";
+import { Alert, toast } from "@keybr/widget";
 import { type ReactNode, useMemo } from "react";
+import { FormattedMessage } from "react-intl";
+import { withKeybrHistory } from "./internal/keybrhistory.ts";
 import { useLoader } from "./internal/loader.ts";
 import { ResultProvider } from "./internal/ResultProvider.tsx";
 import { openResultStorage } from "./internal/storage.ts";
@@ -27,9 +30,25 @@ function useResultStorage(): ResultStorage {
   const pageData = usePageData();
   return useMemo(() => {
     const { publicUser } = pageData;
-    return openResultStorage({
-      type: "private",
-      userId: publicUser.id,
-    });
+    return withKeybrHistory(
+      openResultStorage({
+        type: "private",
+        userId: publicUser.id,
+      }),
+      showImported,
+    );
   }, [pageData]);
+}
+
+function showImported(count: number) {
+  toast(
+    <Alert severity="success">
+      <FormattedMessage
+        id="keybrHistory.imported"
+        defaultMessage="Added {count, plural, one {# lesson} other {# lessons}} from your keybr.com history."
+        values={{ count }}
+      />
+    </Alert>,
+    { autoClose: 6000 },
+  );
 }

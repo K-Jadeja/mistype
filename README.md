@@ -1,3 +1,27 @@
+> **This is a modified version of [keybr.com](https://github.com/aradzie/keybr.com) by Aliaksandr Radzivanovich,
+> changed since December 2026.** It adds adaptive tests, which are made from your own mistakes.
+> It has the same license as the original, the GNU Affero General Public License v3.0.
+
+## Adaptive tests
+
+The original finds the letters which are slow. Adaptive tests also find out *what went wrong*, and make the next test
+from it:
+
+* **Shift.** Holding Shift with the wrong hand, releasing it too early, or keeping it down for too long.
+* **Mixed up letters.** Which letter you hit instead of the right one.
+* **Pairs.** Letters typed in the wrong order, and pairs which are slow even if each letter is fast.
+
+Recent mistakes count more than the old ones. A weak spot which you have fixed goes away, and comes back later to check
+that it is still fixed. The tests are difficult on purpose, so every sixth one is a check-in with ordinary text, which
+shows your real progress.
+
+Have you practiced on keybr.com before? Install the [browser extension](./extension/README.md), and your history from
+there is added automatically, so the very first test is made from it.
+
+Mistakes are kept only in your browser. The code is in [`packages/keybr-lesson/lib/adaptive`](./packages/keybr-lesson/lib/adaptive).
+
+---
+
 [![CI](https://github.com/aradzie/keybr.com/actions/workflows/ci.yml/badge.svg)](https://github.com/aradzie/keybr.com/actions/workflows/ci.yml)
 
 # [keybr.com](https://www.keybr.com/) is not (just) a typing test

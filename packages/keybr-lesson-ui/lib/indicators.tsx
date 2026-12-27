@@ -8,7 +8,7 @@ import {
   type SummaryStats,
 } from "@keybr/result";
 import { Name } from "@keybr/widget";
-import { memo } from "react";
+import { memo, type ReactNode } from "react";
 import { useIntl } from "react-intl";
 import { CurrentKey } from "./CurrentKey.tsx";
 import { DailyGoal } from "./DailyGoal.tsx";
@@ -17,6 +17,24 @@ import * as styles from "./indicators.module.less";
 import { KeySet } from "./KeySet.tsx";
 import { type Names } from "./names.ts";
 import { StreakList } from "./StreakList.tsx";
+
+/** A row with custom content, aligned with the other indicators. */
+export function IndicatorRow({
+  id,
+  name,
+  children,
+}: {
+  id?: string;
+  name: string;
+  children: ReactNode;
+}): ReactNode {
+  return (
+    <div id={id} className={styles.row}>
+      <Name className={styles.name} name={name} />
+      {children}
+    </div>
+  );
+}
 
 export const GaugeRow = memo(function GaugeRow({
   summaryStats,

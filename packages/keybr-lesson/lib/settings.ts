@@ -10,8 +10,11 @@ import {
 import { LessonType } from "./lessontype.ts";
 
 export const lessonProps = {
-  type: itemProp("lesson.type", LessonType.ALL, LessonType.GUIDED),
+  type: itemProp("lesson.type", LessonType.ALL, LessonType.ADAPTIVE),
   length: numberProp("lesson.length", 0, { min: 0, max: 1 }),
+  adaptive: {
+    shiftSide: booleanProp("lesson.adaptive.shiftSide", true),
+  } as const,
   guided: {
     naturalWords: booleanProp("lesson.guided.naturalWords", true),
     keyboardOrder: booleanProp("lesson.guided.keyboardOrder", false),

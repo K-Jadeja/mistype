@@ -7,13 +7,19 @@
   "types": ".types/index.d.ts",
   "dependencies": {
     "@keybr/debug": "*",
+    "@keybr/lesson": "*",
     "@keybr/pages-shared": "*",
     "@keybr/publicid": "*",
     "@keybr/request": "*",
     "@keybr/result": "*",
-    "@keybr/result-io": "*"
+    "@keybr/result-io": "*",
+    "@keybr/settings": "*",
+    "@keybr/widget": "*"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "@keybr/keyboard": "*",
+    "@keybr/textinput": "*"
+  },
   "scripts": {
     "clean": "rm -fr .types",
     "compile": "tsc",

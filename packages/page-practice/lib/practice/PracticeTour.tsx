@@ -5,8 +5,10 @@ import { FormattedMessage } from "react-intl";
 import { KeyDetailsChartDemo } from "./KeyDetailsChartDemo.tsx";
 
 export const PracticeTour = memo(function PracticeTour({
+  adaptive = false,
   onClose,
 }: {
+  readonly adaptive?: boolean;
   readonly onClose?: () => void;
 }) {
   return (
@@ -22,42 +24,70 @@ export const PracticeTour = memo(function PracticeTour({
           }
         />
       </Slide>
-      <Slide size="large">
-        <FormattedMessage
-          id="m_tour02"
-          defaultMessage={
-            "<p>Our teaching method is based on these principles:</p>" +
-            "<p>No boring repetitive exercises. Unlike most other typing tutors, this application does not force you to repeat the same lessons like ‘<em>jjf jjk jjf jjk</em>’ over and over again. This is very annoying and contributes very little to your overall learning.</p>" +
-            "<p>This application uses a sophisticated computer algorithm to generate typing lessons that match your skill level. These lessons consist of random words generated using a subset of the full alphabet of letters. The size of the subset and individual letter frequency is controlled by the algorithm, which provides you with the best learning experience.</p>"
-          }
-        />
-      </Slide>
-      <Slide size="large">
-        <FormattedMessage
-          id="m_tour03"
-          defaultMessage={
-            "<p>Initially it starts generating words from a small subset of the most frequent letters in the alphabet.</p>" +
-            "<p>When you are typing these words, the application measures the time-to-type metric for every letter in that subset. This time is used to measure your learning progress. The more familiar you become with a letter, the less time it takes for you to type it.</p>" +
-            "<p>Once you familiarize yourself with the entire current subset of letters, the algorithm expands it by adding more and more letters to the subset.</p>"
-          }
-        />
-      </Slide>
-      <Slide size="large">
-        <FormattedMessage
-          id="m_tour04"
-          defaultMessage={
-            "<p>When the algorithm includes a new letter to the current subset, the frequency of this letter is artificially increased so that it will be included in every generated word of a lesson.</p>" +
-            "<p>The algorithm can also artificially rearrange letter frequencies, placing an emphasis on the letters with the worst time-to-type metric.</p>" +
-            "<p>This means you will always be typing the letters that you are least familiar with.</p>"
-          }
-        />
-      </Slide>
-      <Slide size="small" anchor={`#${names.textInput}`} position="block-end">
-        <FormattedMessage
-          id="m_tour05"
-          defaultMessage="<p>This is the text board. It displays the text to type out. The text changes for each new lesson. The text is generated automatically from the current subset of letters. Most of the words are not real, but are generated using the phonetic rules of your language so they sound natural and should be easy to pronounce. Besides being funny, this gives us the flexibility to use more words than actually exist.</p>"
-        />
-      </Slide>
+      {adaptive && (
+        <Slide size="large">
+          <FormattedMessage
+            id="m_tour_adaptive01"
+            defaultMessage={
+              "<p>Every test is made from the mistakes you made in the previous ones.</p>" +
+              "<p>The application does not only count your mistakes, it finds out what went wrong: which letter you hit instead, which letters you swap, which pairs slow you down, and whether you hold the right Shift key.</p>" +
+              "<p>The next test uses real words which practice exactly that. When you fix a weak spot it goes away, and comes back later to check that it is still fixed.</p>"
+            }
+          />
+        </Slide>
+      )}
+      {!adaptive && (
+        <Slide size="large">
+          <FormattedMessage
+            id="m_tour02"
+            defaultMessage={
+              "<p>Our teaching method is based on these principles:</p>" +
+              "<p>No boring repetitive exercises. Unlike most other typing tutors, this application does not force you to repeat the same lessons like ‘<em>jjf jjk jjf jjk</em>’ over and over again. This is very annoying and contributes very little to your overall learning.</p>" +
+              "<p>This application uses a sophisticated computer algorithm to generate typing lessons that match your skill level. These lessons consist of random words generated using a subset of the full alphabet of letters. The size of the subset and individual letter frequency is controlled by the algorithm, which provides you with the best learning experience.</p>"
+            }
+          />
+        </Slide>
+      )}
+      {!adaptive && (
+        <Slide size="large">
+          <FormattedMessage
+            id="m_tour03"
+            defaultMessage={
+              "<p>Initially it starts generating words from a small subset of the most frequent letters in the alphabet.</p>" +
+              "<p>When you are typing these words, the application measures the time-to-type metric for every letter in that subset. This time is used to measure your learning progress. The more familiar you become with a letter, the less time it takes for you to type it.</p>" +
+              "<p>Once you familiarize yourself with the entire current subset of letters, the algorithm expands it by adding more and more letters to the subset.</p>"
+            }
+          />
+        </Slide>
+      )}
+      {!adaptive && (
+        <Slide size="large">
+          <FormattedMessage
+            id="m_tour04"
+            defaultMessage={
+              "<p>When the algorithm includes a new letter to the current subset, the frequency of this letter is artificially increased so that it will be included in every generated word of a lesson.</p>" +
+              "<p>The algorithm can also artificially rearrange letter frequencies, placing an emphasis on the letters with the worst time-to-type metric.</p>" +
+              "<p>This means you will always be typing the letters that you are least familiar with.</p>"
+            }
+          />
+        </Slide>
+      )}
+      {!adaptive && (
+        <Slide size="small" anchor={`#${names.textInput}`} position="block-end">
+          <FormattedMessage
+            id="m_tour05"
+            defaultMessage="<p>This is the text board. It displays the text to type out. The text changes for each new lesson. The text is generated automatically from the current subset of letters. Most of the words are not real, but are generated using the phonetic rules of your language so they sound natural and should be easy to pronounce. Besides being funny, this gives us the flexibility to use more words than actually exist.</p>"
+          />
+        </Slide>
+      )}
+      {adaptive && (
+        <Slide size="small" anchor={`#${names.textInput}`} position="block-end">
+          <FormattedMessage
+            id="m_tour_adaptive02"
+            defaultMessage="<p>This is the text board. It displays the text to type out. The text has capitals and punctuation, so you can practice the Shift key as well. Hold Shift with the opposite hand, for example the right Shift for the letter <em>A</em>.</p>"
+          />
+        </Slide>
+      )}
       <Slide size="small" anchor={`#${names.keyboard}`} position="block-start">
         <FormattedMessage
           id="m_tour06"
@@ -93,36 +123,57 @@ export const PracticeTour = memo(function PracticeTour({
           }
         />
       </Slide>
-      <Slide size="small" anchor={`#${names.keySet}`} position="block-end">
-        <FormattedMessage
-          id="m_tour10"
-          defaultMessage="<p>This indicator shows the current subset of letters used to generate the lessons, and your confidence level for every letter in the subset:</p>"
-        />
-        <KeyLegendList />
-      </Slide>
-      <Slide size="small" anchor={`#${names.keySet}`} position="block-end">
-        <FormattedMessage
-          id="m_tour11"
-          defaultMessage="<p>This indicator can also be used to predict the remaining number of lessons that are needed to fully unlock a letter, like in the example chart below. Visit it regularly to get more insight on how your learning is going, to see if you are making a progress.</p>"
-        />
-        <KeyDetailsChartDemo />
-      </Slide>
-      <Slide size="small" anchor={`#${names.currentKey}`} position="block-end">
-        <FormattedMessage
-          id="m_tour12"
-          defaultMessage={
-            "<p>This indicator shows details about the letter with increased frequency, which is currently included in every generated word:</p>" +
-            "<dl>" +
-            "<dt>Best typing speed</dt>" +
-            "<dd>Your best typing speed for this individual letter.</dd>" +
-            "<dt>Confidence level</dt>" +
-            "<dd>A number in range from zero to one which is computed using your typing speed, and indicates your familiarity with this letter. A letter is considered fully learned when it’s confidence level reaches one.</dd>" +
-            "<dt>Learning rate</dt>" +
-            "<dd>How your typing speed is changing with each lesson.</dd>" +
-            "</dl>"
-          }
-        />
-      </Slide>
+      {!adaptive && (
+        <Slide size="small" anchor={`#${names.keySet}`} position="block-end">
+          <FormattedMessage
+            id="m_tour10"
+            defaultMessage="<p>This indicator shows the current subset of letters used to generate the lessons, and your confidence level for every letter in the subset:</p>"
+          />
+          <KeyLegendList />
+        </Slide>
+      )}
+      {!adaptive && (
+        <Slide size="small" anchor={`#${names.keySet}`} position="block-end">
+          <FormattedMessage
+            id="m_tour11"
+            defaultMessage="<p>This indicator can also be used to predict the remaining number of lessons that are needed to fully unlock a letter, like in the example chart below. Visit it regularly to get more insight on how your learning is going, to see if you are making a progress.</p>"
+          />
+          <KeyDetailsChartDemo />
+        </Slide>
+      )}
+      {!adaptive && (
+        <Slide
+          size="small"
+          anchor={`#${names.currentKey}`}
+          position="block-end"
+        >
+          <FormattedMessage
+            id="m_tour12"
+            defaultMessage={
+              "<p>This indicator shows details about the letter with increased frequency, which is currently included in every generated word:</p>" +
+              "<dl>" +
+              "<dt>Best typing speed</dt>" +
+              "<dd>Your best typing speed for this individual letter.</dd>" +
+              "<dt>Confidence level</dt>" +
+              "<dd>A number in range from zero to one which is computed using your typing speed, and indicates your familiarity with this letter. A letter is considered fully learned when it’s confidence level reaches one.</dd>" +
+              "<dt>Learning rate</dt>" +
+              "<dd>How your typing speed is changing with each lesson.</dd>" +
+              "</dl>"
+            }
+          />
+        </Slide>
+      )}
+      {adaptive && (
+        <Slide size="small" anchor={`#${names.plan}`} position="block-end">
+          <FormattedMessage
+            id="m_tour_adaptive03"
+            defaultMessage={
+              "<p>This indicator shows what the current test is about, and why.</p>" +
+              "<p>Every sixth test is a check-in. It is ordinary text which is not aimed at your mistakes. The other tests are difficult on purpose, so compare your check-ins to see your real progress.</p>"
+            }
+          />
+        </Slide>
+      )}
     </Tour>
   );
 });

@@ -3,6 +3,7 @@ import { loadWordList } from "@keybr/content-words";
 import { catchError } from "@keybr/debug";
 import { KeyboardOptions, useKeyboard } from "@keybr/keyboard";
 import {
+  AdaptiveLesson,
   BooksLesson,
   CodeLesson,
   CustomTextLesson,
@@ -10,6 +11,7 @@ import {
   type Lesson,
   lessonProps,
   LessonType,
+  MistakeStore,
   NumbersLesson,
   WordListLesson,
 } from "@keybr/lesson";
@@ -67,6 +69,22 @@ function useLoader(model: PhoneticModel): Lesson | null {
 
     const load = async (): Promise<void> => {
       switch (settings.get(lessonProps.type)) {
+        case LessonType.ADAPTIVE: {
+          const { language } = KeyboardOptions.from(settings);
+          const wordList = await loadWordList(language);
+          if (!didCancel) {
+            setResult(
+              new AdaptiveLesson(
+                settings,
+                keyboard,
+                model,
+                wordList,
+                new MistakeStore(keyboard.layout),
+              ),
+            );
+          }
+          break;
+        }
         case LessonType.GUIDED: {
           const { language } = KeyboardOptions.from(settings);
           const wordList = await loadWordList(language);

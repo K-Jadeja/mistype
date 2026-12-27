@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "keybr.com history",
+  "version": "1.0.0",
+  "description": "Brings your typing history from keybr.com to the adaptive typing tests.",
+  "minimum_chrome_version": "116",
+  "permissions": ["offscreen"],
+  "host_permissions": ["https://www.keybr.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:3000/*"],
+      "js": ["site.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.keybr.com/robots.txt"],
+      "js": ["keybr.js"],
+      "all_frames": true
+    }
+  ]
+}

@@ -13,7 +13,7 @@ import { Slide, type SlideProps } from "./Slide.tsx";
 import * as styles from "./Tour.module.less";
 
 export type TourProps = {
-  readonly children?: readonly ReactElement<SlideProps>[];
+  readonly children?: readonly (ReactElement<SlideProps> | false)[];
   readonly onClose?: () => void;
 };
 
